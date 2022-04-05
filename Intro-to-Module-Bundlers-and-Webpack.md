@@ -36,10 +36,10 @@ We use this to transpile ES6 to ES5. Install the following dependencies:
 - `@babel/plugin-transform-runtime`: if you get regenerator runtime errors you may have forgotten this one!
 - `@babel/preset-react`: only add if creating an app that uses React
 
-To configure babel, we need to create a file called `.babel.config.js` and define any presets and plugins that you've installed. If you use all of the ones above, your `.babel.config.js` will look like this: 
+To configure babel, we need to create a file called `.babelrc` and define any presets and plugins that you've installed. If you use all of the ones above, your `.babelrc` will look like this: 
 
 ```js
-module.exports = {
+{
   "presets": ["@babel/preset-env", "@babel/preset-react"],
   "plugins": ["@babel/plugin-transform-runtime"]
 }
