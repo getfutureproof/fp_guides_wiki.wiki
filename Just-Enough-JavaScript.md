@@ -35,7 +35,7 @@ const | Block scoped. Must be initialized to a value. Cannot be reassigned
 ## Some Essential Operators
 | operator        | description      |
 | ------------- |:-------------:|
-`-    /     *` | Add, subtract, divide, multiply
+`+ -    /    *` | Add, subtract, divide, multiply
 `**` | exponentiation - ‘to the power of’.  
 `%` | modulo - returns whole number remainder of a division eg `5%3 => 2`
 `=` | assignment  - assigns a value to a variable.  
