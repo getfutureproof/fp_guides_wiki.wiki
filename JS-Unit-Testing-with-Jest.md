@@ -83,7 +83,7 @@ To get a check on what percentage of your code has test coverage, jest comes wit
 - Add a new npm script in your package.json:
 ```js
  "scripts": {
-    "test": "jest --watch --silent"
+    "test": "jest --watch --silent",
     "coverage": "jest --coverage"
   },
 ```
