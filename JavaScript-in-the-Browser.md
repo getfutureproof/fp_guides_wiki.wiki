@@ -49,7 +49,7 @@ document.getElementsByClassName('card-text')
 ### getElementsByTagName
 getElementsByTagName fetches all elements of the matching html tag. This returns an HTMLCollection, even if it finds only one matching element. 
 ```js
-document.getElementsByClassName('card-text')
+document.getElementsByTagName('li')
 ```
 
 ***
