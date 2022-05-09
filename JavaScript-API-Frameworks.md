@@ -49,7 +49,7 @@ The port can be any unused port but 3000 is the 'classic' Express port.
 
 Finally let's tell the server to listen out for requests:
 ```js
-server.listen(port, () => console.log(`Express departing now from http://localhost:${port}`!))
+server.listen(port, () => console.log(`Express departing now from http://localhost:${port}!`))
 ```
 
 ### Starting your server
