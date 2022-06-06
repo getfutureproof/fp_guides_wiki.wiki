@@ -21,7 +21,7 @@ Adding the use of [`concurrently`](https://www.npmjs.com/package/concurrently) o
 
 ```html
 <!-- in index.html -->
-<script defer src="bundle.js"><script>
+<script defer src="bundle.js"></script>
 <!-- Update bundle location as required -->
 ```
 
