@@ -57,12 +57,12 @@ The returned actions will be `dispatch`ed to our reducer - see how the action ty
 
 ```js
 // in actions/catActions.js
-export default addCat = e => ({ // imagine this being triggered in a form submit flow, receiving the form event
+export addCat = e => ({ // imagine this being triggered in a form submit flow, receiving the form event
     type: "ADD_A_CAT",
     payload: { name: e.target.name, age: e.target.age }
 })
 
-export default changeFavouriteCat = id => ({ // imagine this being passed a cat's id
+export changeFavouriteCat = id => ({ // imagine this being passed a cat's id
     type: "SELECT_FAVE_CAT",
     payload: id
 })
