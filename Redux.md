@@ -25,15 +25,15 @@ const initState = { all: [{ id: 101, name: "Zelda", age: 3 }], favourite: null }
 const catsReducer = (state=initState, action) => {
     // Inside the reducer function, a switch statement will examine the action object's `type` value and decide what to do
     switch(action.type){
-        case: "ADD_A_CAT": // Expecting an action like { type: "ADD_A_CAT", payload: { id: 235, name: Tigerlily, age: 10 } }
+        case "ADD_A_CAT": // Expecting an action like { type: "ADD_A_CAT", payload: { id: 235, name: Tigerlily, age: 10 } }
             const newCat = action.payload;
             // Remember to use the spread operator to make sure you don't lose the rest of your state object
             // This is NOT like React's setState!
             return { ...state, all: [ ...state.all, newCat ] };
-        case: "SELECT_FAVE_CAT": // Expecting an action like { type: "SELECT_FAVE_CAT", payload: 235 }
+        case "SELECT_FAVE_CAT": // Expecting an action like { type: "SELECT_FAVE_CAT", payload: 235 }
             const faveCat = state.all.find(c => c.id ==== action.payload);
             return { ...state, favourite: faveCat }
-        case: "UPDATE_A_CAT": // Expecting an action like { type: "UPDATE_A_CAT", payload: { id: 101, name: "Princess Zelda", age: 3 } }
+        case "UPDATE_A_CAT": // Expecting an action like { type: "UPDATE_A_CAT", payload: { id: 101, name: "Princess Zelda", age: 3 } }
             const catToUpdate = state.all.find(c => c.id === action.payload.id);
             const index = state.all.indexOf(catToUpdate);
             // Using slice is very common for this logic, it's worth getting comfy with slice!
