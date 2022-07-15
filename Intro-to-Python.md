@@ -8,7 +8,7 @@ Python is popular as it can be used to solve complex problems but has a beginner
 
 ## Who uses it?
 
-Many of the biggest tech companies in the world reply heavily on Python as one of their key languages.
+Many of the biggest tech companies in the world rely heavily on Python as one of their key languages.
 
 Netflix for example, uses Python for its machine learning capabilities, to recommend films and tv that you may enjoy based on past preferences. Dropbox is another, which has used Python to scale rapidly, even hiring its creator Guido van Rossum to work with them for a while. Other notable users includes Google and Spotify. [Paypal](https://github.com/paypal/Checkout-Python-SDK) and [NASA](https://github.com/nasa/apod-api) also use Python, have a look at their APIs.
 
