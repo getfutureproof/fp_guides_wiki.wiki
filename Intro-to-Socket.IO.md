@@ -190,4 +190,4 @@ To leave a room, send an event to the server that triggers your departure:
 ## Nota Bene
 - Don't send too much data in your socket events. If you hit a max callback issue, check what you are sending!
 - Make sure to disconnect from rooms and socket connections when on departure!
-- The [emit cheatsheet](https://socket.io/docs/emit-cheatsheet/) from the Socket.IO docs is invaluable!
+- The [emit cheatsheet](https://socket.io/docs/v4/emitting-events/) from the Socket.IO docs is invaluable!
