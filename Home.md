@@ -1,14 +1,14 @@
 
 # Welcome to the La Fosse Academy study wiki!
-Here you will find guides and notes on the topics covered on the [futureproof](https://getfutureproof.co.uk/) coding course.
+Here you will find guides and notes on the topics covered on the [La Fosse Academy](https://getfutureproof.co.uk/) coding course.
 
-LAP | Week(s) | Overview | 
----- | ------ | ------- |
-[Pre-work](https://github.com/getfutureproof/fp_guides_wiki/wiki/Pre-work) | Pre-course | Environment setup 
-[LAP 1](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-1) | 1 - 3 | Programming principles, HTML, CSS and JavaScript
-[LAP 2](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-2) | 4 - 6 | Databases, cyber security and architecture
-[LAP 3](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-3) | 7 - 9 | React, TDD, and environment management
-[LAP 4](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-4) | 10 - 12 | Python and principles of data science
+| LAP | Week(s) | Overview | 
+|:---:|:-------:|:--------:|
+|[Pre-work](https://github.com/getfutureproof/fp_guides_wiki/wiki/Pre-work) | Pre-course | Environment setup |
+|[LAP 1](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-1) | 1 - 3 | Programming principles, HTML, CSS and JavaScript |
+|[LAP 2](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-2) | 4 - 6 | Databases, cyber security and architecture |
+|[LAP 3](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-3) | 7 - 9 | React, TDD, and environment management |
+|[LAP 4](https://github.com/getfutureproof/fp_guides_wiki/wiki/LAP-4) | 10 - 12 | Python and principles of data science |
 
 
 ***
