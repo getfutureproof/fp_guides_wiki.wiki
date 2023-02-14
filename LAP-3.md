@@ -3,7 +3,7 @@ React and building a slick user interface is the main focus of this LAP. We'll c
 ### Topics
 
 | Topic | Description | Technologies |
-|-------|-------------|:------------:|
+|:-----:|:-----------:|:------------:|
 | [Intro to Module Bundlers & Webpack Setup](https://github.com/getfutureproof/fp_guides_wiki/wiki/Intro-to-Module-Bundlers-and-Webpack) | Setting up and using the Webpack module bundler. | Webpack - Babel |
 | [Intro to React](https://github.com/getfutureproof/fp_guides_wiki/wiki/Intro-to-React) | Getting started with a basic React app and file structure. | React - JavaScript - JSX - HTML |
 | [Testing React](https://github.com/getfutureproof/fp_guides_wiki/wiki/Testing-React:-Jest-and-React-Testing-Library) | Adding tests to a React project. | React - JavaScript - JSX - Jest - React Testing Library |
