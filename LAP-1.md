@@ -24,6 +24,15 @@ This LAP is all about learning programming principles through the use of JavaScr
 | [JavaScript as a Backend](https://github.com/getfutureproof/fp_guides_wiki/wiki/JavaScript-as-a-Backend) | Introduction to Node.js and how to make a basic HTTP server. | Node.js |
 | [JavaScript API Frameworks](https://github.com/getfutureproof/fp_guides_wiki/wiki/JavaScript-API-Frameworks) | Building an API with Express.js. | Node.js - Express.js |
 
+### Additional Resources
+* [Basic AWS Setup](https://github.com/getfutureproof/fp_guides_wiki/wiki/Basic-AWS-Setup)
+* [Static Site Deployment with AWS S3](https://github.com/getfutureproof/fp_guides_wiki/wiki/Deployment-101-with-AWS-S3)
+* [Static Site Deployment with Netlify](https://github.com/getfutureproof/fp_guides_wiki/wiki/Deploy-101)
+* [CSS Selectors Cheatsheet](https://github.com/getfutureproof/fp_guides_wiki/wiki/CSS-Selectors-Cheatsheet)
+* [git CLI Cheatsheet](https://github.com/getfutureproof/fp_guides_wiki/wiki/git-CLI-Cheatsheet)
+* [Writing READMEs](https://github.com/getfutureproof/fp_guides_wiki/wiki/Writing-READMEs)
+* [Pnpm guide](https://github.com/getfutureproof/fp_guides_wiki/wiki/Pnpm)
+
 ### Testing Resources
 * [JS Unit Testing with Jest](https://github.com/getfutureproof/fp_guides_wiki/wiki/JS-Unit-Testing-with-Jest)
 * [JS Unit Testing with Mocha & Chai](https://github.com/getfutureproof/fp_guides_wiki/wiki/JS-Unit-Testing-with-Mocha-and-Chai)
@@ -33,7 +42,7 @@ This LAP is all about learning programming principles through the use of JavaScr
 * [Mocking Fetch Requests for Testing](https://github.com/getfutureproof/fp_guides_wiki/wiki/Mocking-Fetch-Requests-for-Testing-with-Jest)
 
 
-### Additional Resources
+### More Resources
 * [Publishing an NPM package](https://github.com/getfutureproof/fp_guides_wiki/wiki/Publishing-an-NPM-package)
 * [Browserify: `require` on the client side](https://github.com/getfutureproof/fp_guides_wiki/wiki/Browserify)
 * [Watchify: A Simple Solution for a Client Side Dev Server](https://github.com/getfutureproof/fp_guides_wiki/wiki/Simple-Client-Side-Dev-Server)
