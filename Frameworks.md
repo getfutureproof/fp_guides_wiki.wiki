@@ -18,5 +18,5 @@ Hard to get started
 
 # Resources
 [Bootstrap Docs](https://getbootstrap.com/docs/4.5/getting-started/introduction/) \
-[Bootstrap CSS file](https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.css)
+[Bootstrap CSS file](https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.css) \
 [Tailwind Docs](https://tailwindcss.com/docs/installation)
