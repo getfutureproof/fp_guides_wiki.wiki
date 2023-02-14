@@ -12,7 +12,6 @@ This LAP is all about learning programming principles through the use of JavaScr
 | [Just Enough JavaScript](https://github.com/getfutureproof/fp_guides_wiki/wiki/Just-Enough-JavaScript) | Core JavaScript principles including data types, variables and logical operators. | JavaScript |
 | [Intro to TDD](https://github.com/getfutureproof/fp_guides_wiki/wiki/Intro-to-TDD) | Overview of what is meant by TDD, types of testing and some of the tools available to get started. | JavaScript - Jest - Mocha - Chai |
 | [JS Unit Testing with Jest](https://github.com/getfutureproof/fp_guides_wiki/wiki/JS-Unit-Testing-with-Jest) | Introduction to the concept of unit testing with examples using Jest. | JavaScript - Jest |
-
 | [Principles of Programming](https://github.com/getfutureproof/fp_guides_wiki/wiki/Principles-of-Programming) | Discussion of the basic concepts of programming. | N/A |
 | [Programming Languages Q&A](https://github.com/getfutureproof/fp_guides_wiki/wiki/Programming-Languages-Q&A) | History and overview of the different types of programming languages. | N/A |
 | [Data in JavaScript](https://github.com/getfutureproof/fp_guides_wiki/wiki/Data-in-JavaScript) | A look at the different types of data in JavaScript. | JavaScript |
