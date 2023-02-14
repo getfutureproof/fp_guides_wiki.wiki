@@ -3,7 +3,16 @@ This LAP is all about learning programming principles through the use of JavaScr
 ### Topics
 
 | Topic | Description | Technologies |
-|-------|-------------|:------------:|
+|:-----:|:-----------:|:------------:|
+| [HTML Basics](https://github.com/getfutureproof/fp_guides_wiki/wiki/HTML-Basics) | Key concepts of HTML required to start building a web page. | HTML |
+| [CSS Basics](https://github.com/getfutureproof/fp_guides_wiki/wiki/CSS-Basics) | Introduction to CSS and how to apply it to HTML. | HTML - CSS | 
+| [Site Planning & Layout](https://github.com/getfutureproof/fp_guides_wiki/wiki/Site-Planning-and-Layout) | High level discussion of the principles of site planning, including some more advanced CSS concepts. | HTML - CSS |
+| [Frameworks](https://github.com/getfutureproof/fp_guides_wiki/wiki/Frameworks) | Short introduction on how to get started with HTML/CSS frameworks. | HTML - CSS - Bootstrap |
+| [Responsive Design](https://github.com/getfutureproof/fp_guides_wiki/wiki/Responsive-Design) | How to create designs that work across various devices, including a discussion of what is meant by 'Mobile-First'. | HTML - CSS |
+| [Just Enough JavaScript](https://github.com/getfutureproof/fp_guides_wiki/wiki/Just-Enough-JavaScript) | Core JavaScript principles including data types, variables and logical operators. | JavaScript |
+| [Intro to TDD](https://github.com/getfutureproof/fp_guides_wiki/wiki/Intro-to-TDD) | Overview of what is meant by TDD, types of testing and some of the tools available to get started. | JavaScript - Jest - Mocha - Chai |
+| [JS Unit Testing with Jest](https://github.com/getfutureproof/fp_guides_wiki/wiki/JS-Unit-Testing-with-Jest) | Introduction to the concept of unit testing with examples using Jest. | JavaScript - Jest |
+
 | [Principles of Programming](https://github.com/getfutureproof/fp_guides_wiki/wiki/Principles-of-Programming) | Discussion of the basic concepts of programming. | N/A |
 | [Programming Languages Q&A](https://github.com/getfutureproof/fp_guides_wiki/wiki/Programming-Languages-Q&A) | History and overview of the different types of programming languages. | N/A |
 | [Data in JavaScript](https://github.com/getfutureproof/fp_guides_wiki/wiki/Data-in-JavaScript) | A look at the different types of data in JavaScript. | JavaScript |
