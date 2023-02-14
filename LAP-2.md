@@ -18,5 +18,6 @@ In LAP 2 we look at databases, both relational and non-relational. You'll learn 
 * [PRG Pattern](https://github.com/getfutureproof/fp_guides_wiki/wiki/PRG-Pattern)
 * [Docker 101](https://github.com/getfutureproof/fp_guides_wiki/wiki/Docker-101-Cheatsheet)
 * [Docker Compose 101](https://github.com/getfutureproof/fp_guides_wiki/wiki/Docker-Compose-101)
+* [Azure Docs](https://learn.microsoft.com/en-gb/azure/?product=popular)
 * [AWS Deployment](https://github.com/getfutureproof/fp_guides_wiki/wiki/AWS-Deployment)
 * [Deploying a Database](https://github.com/getfutureproof/fp_guides_wiki/wiki/Deploying-a-Database)
