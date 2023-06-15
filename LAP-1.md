@@ -1,4 +1,4 @@
-This LAP is all about learning programming principles through the use of JavaScript. We'll cover logic, data and actions as well as writing good pseudocode to help us break down problems. With your newly learned JS skills you'll learn to interact with the browser and APIs. Finally, we'll dive into the backend with Node.js and frameworks like Express.
+This LAP is all about learning programming principles through the use of JavaScript. Get to grips with all the key development tools (command line, text editor, git) and start collaborating with your peers on projects, whilst adopting Agile practices. This lap makes sure you are a confident JavaScript developer. You will work on programming fundamentals including logic, data, actions, and writing pseudocode. You’ll learn how to use JavaScript to interact with the browser, use APIs and start testing your code. We'll cover logic, data and actions as well as writing good pseudocode to help us break down problems. With your newly learned JS skills, you'll learn to interact with the browser and APIs. Finally, we'll dive into the backend with Node.js and frameworks like Express.
 
 ### Topics
 
