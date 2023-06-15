@@ -10,7 +10,6 @@ _Please use this guide to build your READMEs on the course and beyond._
         * Installation & usage
         * Technologies
         * Process
-        * Licence
 
     * Should have:
         * Screenshots/Images
@@ -96,7 +95,3 @@ for(let counter = 0; counter <= number; counter++){
 
 * HTML/CSS for a fun game.
 * Deployed on Heroku.
-
-## Licence
-
-* [MIT licence](https://opensource.org/licenses/mit-license.php) 
