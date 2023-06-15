@@ -1,4 +1,5 @@
-React and building a slick user interface is the main focus of this LAP. We'll cover all the nuances of the library like components and props, as well as managing state. To help with your use of React we will introduce you to Redux and how testing in React differs from what you've already learned. We'll finish LAP 3 with an overview of DevOps, a useful subject to know as you move into the industry.
+You’ll be able to write code in React, a JavaScript framework, by the end of this lap.
+It means you’ll be creating slick front ends with ease. You will develop an awareness of component drive development. learn how to structure your React application using industry-standard principles and how to share data across React components. 
 
 ### Topics
 
