@@ -1,4 +1,4 @@
-The final LAP revolves around transferring what you have learned in the previous 3 to a new language, Python. We'll look at the differences in syntax and methods from JavaScript and introduce you to two new frameworks, Django and Flask. In this LAP we will also talk about Object Oriented Programming in more depth. The LAP will wrap up with an intro to Data Science so that you are familiar with the concepts.
+In the final lap, we add a new language to your programming repertoire – Python. You’ll learn a new Python framework and dive deeper into object-oriented programming. We finish the week with an intro to data visualisation and manipulation, for which Python is commonly used.
 
 ### Topics
 
