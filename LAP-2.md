@@ -1,4 +1,4 @@
-In LAP 2 we look at databases, both relational and non-relational. You'll learn to work with them, as well as connect them to apps by starting to build some APIs of your own. We'll also cover some important Computer Science concepts here by discussing Systems Architecture, Performance.
+In LAP 2 we look at databases, both relational and non-relational. You’ll get stuck into the back end by learning all about databases. Picking up SQL and NoSQL, you’ll be a pro at storing and managing data. You’ll even connect your databases to your front end via your own APIs. We’ll also cover off three more vital topics to any developer: containerisation, security and architecture. 
 
 ### Topics
 
