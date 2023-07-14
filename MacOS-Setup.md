@@ -60,12 +60,12 @@ Although we will use Docker for many things, we will also install node locally f
     + In your terminal, run `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.36.0/install.sh | bash`
     + Confirm the install with `nvm ls`
     + If `nvm ls` gives you an error, see [Troubleshooting](#Troubleshooting) below
-    + Install a version of node with `nvm install v<version>` eg. `nvm install v12.19.0`
-    + Make it your default version with `nvm alias default <version>` eg. `nvm alias default 12.19.0` and restart your shell
+    + Install a version of node with `nvm install v<version>` eg. `nvm install v18.16.1`
+    + Make it your default version with `nvm alias default <version>` eg. `nvm alias default 18.16.1` and restart your shell
     + You can install as many different versions of node as you like and switch between them with `nvm use <version>` or update your default as shown above
 - **Confirm your node installation**
     + In your chosen shell, run `node -v` (you'll have to reopen the shell if you just set a new default in nvm)
-    + If you see a version number eg. `v12.19.0` then your install was successful!
+    + If you see a version number eg. `v18.16.1` then your install was successful!
     + You should also get version numbers back for `npm -v` and `npx -v`
 - **Install your first global node package**
     + `npm install -g laughs`
