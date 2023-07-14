@@ -54,7 +54,7 @@ Although we will use Docker for many things, we will also install node locally f
 - Download and install nodejs using the [official installation guides](https://nodejs.org/en/download/)
 - Confirm your node installation
     + In your terminal, run `node -v`
-    + If you see a version number eg. `v12.19.0` then your install was successful!
+    + If you see a version number eg. `v18.16.1` then your install was successful!
     + You should also get version numbers back for `npm -v` and `npx -v`
 - Install your first global node package
     + `npm install -g laughs`
