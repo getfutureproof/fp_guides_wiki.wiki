@@ -22,8 +22,8 @@ When selecting the various options:
 Others are up to you but the defaults are generally good.
 
 Open GitBash and configure git: \
-`git config --global user.name "your name"` eg. `git config --global user.name "getfutureproof"` \
-`git config --global user.email "your email"` eg. `git config --global user.email "admin@getfutureproof.co.uk"` \
+`git config --global user.name "your name"` eg. `git config --global user.name "lafosse"` \
+`git config --global user.email "your email"` eg. `git config --global user.email "admin@lafosse,com"` \
 
 When working on different operating systems, our line endings may end up getting changed. We will unify our line ending to match Unix-style: \
 `git config --global core.autocrlf input`
