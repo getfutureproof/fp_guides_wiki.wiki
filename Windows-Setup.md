@@ -97,7 +97,7 @@ Although we will use Docker for many things, we will also install node locally f
     + Once the scripts have finished running, follow the prompt to hit ENTER and restart your machine
 - **Confirm your node installation**
     + After restarting your machine, open GitBash and type `node -v`
-    + If you see a version number eg. `v12.19.0` then your install was successful!
+    + If you see a version number eg. `v18.16.1` then your install was successful!
     + You should also get version numbers back for `npm -v` and `npx -v`
     + **If this does not work** try `winpty node -v`
     + **If winpty worked** then follow the [instructions below](#the-bashrc-file) to add an alias to a `.bashrc` file
