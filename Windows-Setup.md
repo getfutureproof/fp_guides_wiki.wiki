@@ -1,5 +1,5 @@
 ***
-*_We recommend combining GitBash and Docker containers during futureproof - and beyond!_* \
+*_We recommend combining GitBash and Docker containers during La Fosse Academy - and beyond!_* \
 *_For more details on other options for local env setup for Windows, check out [this great resource](https://docs.microsoft.com/en-us/windows/dev-environment/overview)._*
 ***
 
@@ -30,7 +30,7 @@ When working on different operating systems, our line endings may end up getting
 
 ### Set up your SSH key
 - run `ssh-keygen` and follow the instructions. If it asks if you want to overwrite, say no.
-- Run `cat ~/.ssh/id_rsa.pub` and copy the output
+- Run `cat ~/.ssh/id_rsa.pub` and copy the output. If it returns with an error with `cat` open up your Windows PowerShell and continue the steps here.
 - Visit the [GitHub SSH Keys setting page](https://github.com/settings/keys) in your browser and click 'New SSH Key'
 - Give it a title, anything you like to indicate the machine this key is for, and paste in your key
 - The first time you clone and push you may see warning that a new RSA key is being added, this is normal!
