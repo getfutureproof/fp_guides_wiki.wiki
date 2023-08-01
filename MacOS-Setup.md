@@ -1,5 +1,5 @@
 ***
-*_We recommend using Docker containers during futureproof - and beyond!_* \
+*_We recommend using Docker containers during La Fosse Academy - and beyond!_* \
 *_For more details on other options for local env setup for MacOS, check out the [Optional](https://github.com/getfutureproof/fp_guides_wiki/wiki/MacOS-Setup#Optional) section below._*
 ***
 
