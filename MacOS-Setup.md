@@ -48,12 +48,6 @@ If you do, you will however need to take one more step when setting up CLI acces
 
 ---
 
-### Test run GitHub!
-Add yourself to your cohort roster in [this repo](https://github.com/getfutureproof/fp_study_notes_hello_github). Roll call!
-Note that this repo is used to power our [cohorts website](http://cohorts.getfutureproof.co.uk/) so add your name as you would like it to appear on there!
-
----
-
 ### Get node locally and install a global package
 Although we will use Docker for many things, we will also install node locally for some global use tools that we may use. [nvm](https://github.com/nvm-sh/nvm/blob/master/README.md) is a great tool that lets us install multiple versions of node and switch between them easily.
 - **Install Node Version Manager**
