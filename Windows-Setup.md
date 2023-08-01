@@ -53,12 +53,6 @@ If you do, you will however need to take one more step when setting up CLI acces
 
 ---
 
-### Test run GitHub!
-Add yourself to your cohort roster in [this repo](https://github.com/getfutureproof/fp_study_notes_hello_github). Roll call!
-Note that this repo is used to power our [cohorts website](http://cohorts.getfutureproof.co.uk/) so add your name as you would like it to appear on there!
-
----
-
 ### Install Chocolatey
 _Note this is not really "essential" but will be very useful!_ \
 The deliciously named [Chocolatey](https://chocolatey.org/) is a popular package manager for Windows applications.
