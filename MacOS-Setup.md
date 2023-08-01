@@ -1,18 +1,18 @@
-***
-*_We recommend using Docker containers during La Fosse Academy - and beyond!_* \
-*_For more details on other options for local env setup for MacOS, check out the [Optional](https://github.com/getfutureproof/fp_guides_wiki/wiki/MacOS-Setup#Optional) section below._*
-***
+##
+_Read the guide to help you setup your development environment on MacOS for La Fosse Academy_
+##
 
 # Dev Environment Setup: MacOS
 _Please note this is designed for MacOS Catalina. If you are on a different version, you may need to refer to external materials if you come across any issues!_
 
 ### VS Code
-There are plenty of options for code editors and you are welcome to use any alternatives. Your instructors will be using VS Code which is a very popular and extendable offering.
+During the training, your instructors will be using the very popular code editor, VS Code for building and debugging your applications. There are plenty of options for code editors and you are welcome to use any alternatives. 
 - Download and install [VS Code](https://code.visualstudio.com/download)
 
 ## Preparing: 
 ### Install Xcode Command Line Tools
-In your terminal run: `xcode-select --install` 
+Open up your terminal by searching your laptop. 
+In your terminal run (write and enter): `xcode-select --install` 
 If you hit any issues, download directly from [here](https://developer.apple.com/download/more/?=command%20line%20tools) (select the most recent stable version or the one stated for your OS version).
 The installation can take a little time - at least 5 minutes. Grab yourself a tea.
 
@@ -25,22 +25,21 @@ _Note this is not really "essential" but will be very useful!_ \
 ---
 
 ### Connect git to GitHub
-- Run: `git version` to see if you have git installed.
+- In your terminal run: `git version` to see if you have git installed.
 - You probably do but if not run: `brew install git` (this is using Homebrew - see [above](#install-homebrew))
 - To configure it to connect to your GitHub account run:\
   `git config --global user.email “your@emailadd.com”`\
   `git config --global user.name “yourGithubUsername”`
 
 ### Setup an SSH key (and add it to your GitHub account)
-- Run: `ssh-keygen` and follow the instructions. If it asks if you want to overwrite, say no.
-- Run: `cat ~/.ssh/id_rsa.pub` and copy the output.
+- In your terminal run: `ssh-keygen` and follow the instructions. If it asks if you want to overwrite, say no.
+- In your terminal run: `cat ~/.ssh/id_rsa.pub` and copy the output.
 - Visit the [GitHub SSH keys settings page](https://github.com/settings/keys) in your browser and click ‘New SSH Key’
 - Give it a title (anything you want to indicate the machine this key is for) and paste in your key.
 
 ### Generate Personal Access Token
 We strongly recommend that you set up [two factor authentication (2FA)](https://github.com/settings/security) for your GitHub account - and any other accounts for that matter! \
 If you do, you will however need to take one more step when setting up CLI access. \
-**NB: From August 21st 2021, all users regardless of auth setup will require a PAT instead of password for CLI access**
 - Generate new [Personal Access Token](https://github.com/settings/tokens) - *make sure to copy it!*
 - Use this instead of your password on prompt when making your first interaction with GitHub from the CLI (should only happen once)
 - If you are not being prompted for a password, run `git config --global --unset user.password` and try again!
@@ -159,3 +158,8 @@ If you are getting permissions errors, you may be using an account which does no
 Sometimes zsh gets wrongly suspicious of your files! You can disable this 'feature' by adding the following to your `.zshrc` file (see 'Shell Configuration File' above)
 - `ZSH_DISABLE_COMPFIX="true"`
 - Save the file and reload your shell
+
+***
+*_We recommend using Docker containers during La Fosse Academy - and beyond!_* \
+*_For more details on other options for local env setup for MacOS, check out the [Optional](https://github.com/getfutureproof/fp_guides_wiki/wiki/MacOS-Setup#Optional) section below._*
+***
