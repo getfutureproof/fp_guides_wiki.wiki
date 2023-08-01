@@ -1,6 +1,6 @@
 ***
 
-**_Warning: WSL is not officially supported by futureproof!_**
+**_Warning: WSL is not officially supported by La Fosse Academy!_**
 
 ***
 *_We recommend using Docker containers during futureproof - and beyond!_* \
