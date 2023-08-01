@@ -1,3 +1,8 @@
+##
+_Read the guide to help you setup your development environment on MacOS for La Fosse Academy_
+##
+
+
 ***
 *_We recommend combining GitBash and Docker containers during La Fosse Academy - and beyond!_* \
 *_For more details on other options for local env setup for Windows, check out [this great resource](https://docs.microsoft.com/en-us/windows/dev-environment/overview)._*
@@ -6,10 +11,11 @@
 # Dev Environment Setup: Windows
 
 ### VS Code
-There are plenty of options for code editors and you are welcome to use any alternatives. Your instructors will be using VS Code which is a very popular and extendable offering.
+During the training, your instructors will be using the very popular code editor, VS Code for building and debugging your applications. There are plenty of options for code editors and you are welcome to use any alternatives.
 - Download and install [VS Code](https://code.visualstudio.com/download)
 
 ### Git & GitBash Setup
+Git is a version control system that lets developers track source code changes during software development. Git Bash is an application for Microsoft Windows, allowing developers to use Git in a command-line interface.
 Install the [latest release of git](https://git-scm.com/). Keep the standard options (***make sure Git Bash is included in your install***).
 When selecting the various options:
 - your default editor: Visual Studio Code
@@ -29,8 +35,8 @@ When working on different operating systems, our line endings may end up getting
 `git config --global core.autocrlf input`
 
 ### Set up your SSH key
-- run `ssh-keygen` and follow the instructions. If it asks if you want to overwrite, say no.
-- Run `cat ~/.ssh/id_rsa.pub` and copy the output. If it returns with an error with `cat` open up your Windows PowerShell and continue the steps here.
+- In your terminal run `ssh-keygen` and follow the instructions. If it asks if you want to overwrite, say no.
+- In your terminal run `cat ~/.ssh/id_rsa.pub` and copy the output. If it returns with an error with `cat` open up your Windows PowerShell and continue the steps here.
 - Visit the [GitHub SSH Keys setting page](https://github.com/settings/keys) in your browser and click 'New SSH Key'
 - Give it a title, anything you like to indicate the machine this key is for, and paste in your key
 - The first time you clone and push you may see warning that a new RSA key is being added, this is normal!
