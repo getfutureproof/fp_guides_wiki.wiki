@@ -114,14 +114,14 @@ To have control of our Python versions we are going to use a tool called `pyenv`
     + Restart your bash shell and run `pyenv --version` to confirm the installation
         - If you receive a permission denied or a command not found error, check the [documentation](https://github.com/pyenv-win/pyenv-win#finish-the-installation) for how to manually set environment variables even if you used [Chocolatey](https://chocolatey.org/).
     + Navigate to your home directory with `cd ~` and run `pyenv rehash`
-- **Install Python 3.9.1 with pyenv and set it as your global default version**
-    + At time of writing 3.9.1 is the latest stable version
-    + `pyenv install 3.9.1` (we can easily get other versions later on if you want)
-    + `pyenv global 3.9.1`
+- **Install Python 3.11.5 with pyenv and set it as your global default version**
+    + At time of writing 3.11.5 is the latest stable version
+    + `pyenv install 3.11.5` (we can easily get other versions later on if you want)
+    + `pyenv global 3.11.5`
     + `pyenv rehash`
 - **Confirm your python installation**
     + `python --version`
-    + If you see a version number eg. `Python 3.9.1` then your install was successful!
+    + If you see a version number eg. `Python 3.11.5` then your install was successful!
     + You should also get a version number back for `python -m pip --version`
     + **If this does not work** try `winpty python --version`
         + **If winpty worked** then follow the [instructions below](#the-bashrc-file) to add an alias to a `.bashrc` file
