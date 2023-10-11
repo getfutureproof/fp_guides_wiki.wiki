@@ -74,10 +74,10 @@ We will take over control of our Python versions by using a tool called `pyenv`
 - **Update your shell configuration to work with pyenv**
     + Use the [instructions below](#Shell-Configuration-File) to locate and open your shell configuration file
     + Add `eval "$(pyenv init -)"` to the file, save close and reload your shell
-- **Install Python 3.9.1 with pyenv and set it as your global default version**
-    + At time of writing 3.9.1 is the latest stable version
-    + `pyenv install 3.9.1` (we can easily get other versions later on if you want)
-    + `pyenv global 3.9.1`
+- **Install Python 3.11.5 with pyenv and set it as your global default version**
+    + At time of writing 3.11.5 is the latest stable version
+    + `pyenv install 3.11.5` (we can easily get other versions later on if you want)
+    + `pyenv global 3.11.5`
 - **Confirm your python installation**
     + In your chosen shell type `python --version`
     + If you see a version number eg. `Python 3.9.1` then your install was successful!
