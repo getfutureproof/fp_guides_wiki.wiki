@@ -80,7 +80,7 @@ We will take over control of our Python versions by using a tool called `pyenv`
     + `pyenv global 3.11.5`
 - **Confirm your python installation**
     + In your chosen shell type `python --version`
-    + If you see a version number eg. `Python 3.9.1` then your install was successful!
+    + If you see a version number eg. `Python 3.11.5` then your install was successful!
     + You should also get a version number back for `python -m pip --version`
 - **Check out the 'Zen of Python'**
     + `python` - to enter a python shell (bye, bash!)
