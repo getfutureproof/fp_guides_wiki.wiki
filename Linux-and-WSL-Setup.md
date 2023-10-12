@@ -1,6 +1,6 @@
 ***
 
-**_:warning: WSL is not officially supported by La Fosse Academy! we recommend following [this setup] instead (https://github.com/getfutureproof/fp_guides_wiki/wiki/Windows-Setup)_**
+**_:warning: WSL is not officially supported by La Fosse Academy! we recommend following [this setup](https://github.com/getfutureproof/fp_guides_wiki/wiki/Windows-Setup) instead_**
 
 ***
 *_We recommend using Docker containers during futureproof - and beyond!_* \
